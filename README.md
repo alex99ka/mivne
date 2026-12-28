@@ -10,7 +10,7 @@
 
 | | קובץ | איך מתקינים |
 |---|---|---|
-| **אנדרואיד** | [mivne-0.8.0.apk](https://github.com/alex99ka/mivne/releases/download/trial-8/mivne-0.8.0.apk) | פותחים את הקובץ, מאשרים התקנה ממקור לא מוכר ומתקינים |
+| **אנדרואיד** | [mivne-0.9.0.apk](https://github.com/alex99ka/mivne/releases/download/trial-9/mivne-0.9.0.apk) | פותחים את הקובץ, מאשרים התקנה ממקור לא מוכר ומתקינים |
 | **Windows** | עוד אין | |
 
 גרסאות חדשות מופיעות ב[דף הגרסאות](https://github.com/alex99ka/mivne/releases). מתקינים אותן מעל הקיימת, וההתקדמות נשמרת.
